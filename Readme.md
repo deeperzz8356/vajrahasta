@@ -21,7 +21,7 @@ The proposed system is designed to combine:
 - Android companion application
 - Virtual prosthetic-hand simulation
 
-The current development strategy is **software-first** because physical hardware is not yet available.
+The development strategy described here is software-first; the public repository focuses on model-development materials.
 
 ---
 
@@ -48,7 +48,7 @@ The software architecture is designed so that AI models can first be developed a
 
 # 2. Current Development Strategy
 
-Because physical hardware is not currently available, development follows this order:
+The proposed development sequence is:
 
 ```text
 Public / Synthetic Datasets
