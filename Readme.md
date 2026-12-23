@@ -1,6 +1,12 @@
 # Project Vajrahasta — AI-Based Prosthetic Hand
 
-An AI-powered, modular prosthetic hand software platform designed to combine:
+Research repository for a modular prosthetic-hand project. The current public snapshot includes bottle instance-segmentation training scripts and notebooks. The broader system described below is a project objective, not a claim that each component is implemented or validated.
+
+**Reproduce the bottle-segmentation training:** Open [`ml_acrhitecture/train_bottle_segmentation_colab.ipynb`](ml_acrhitecture/train_bottle_segmentation_colab.ipynb) in Google Colab, or follow the cell-marked [`train_bottle_segmentation_colab.py`](ml_acrhitecture/train_bottle_segmentation_colab.py). The script expects a GPU runtime, Google Drive, and a `ROBOFLOW_API_KEY` Colab secret with access to the configured dataset. It installs Ultralytics and Roboflow, trains YOLO11n-seg, and evaluates on the test split. Dataset access, training, and results have not been independently verified here.
+
+**Demo:** Add a current segmentation screenshot or recording here.
+
+The proposed system is designed to combine:
 
 - EMG gesture recognition
 - Computer vision
@@ -62,3 +68,4 @@ Virtual Prosthetic Simulation
 Embedded Deployment
         ↓
 Physical Hardware Integration
+```
